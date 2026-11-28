@@ -23,6 +23,7 @@ only so nobody has to guess.
 | `dl_fft` | 0.6.0 | MIT (declared in its `idf_component.yml`) | <https://github.com/espressif/esp-dl> |
 | `esp-sr` | 2.4.7 | **Espressif MIT** | <https://github.com/espressif/esp-sr> |
 | `esp_audio_codec` | 2.6.2 | **Espressif Modified MIT** | <https://github.com/espressif/esp-adf-libs> |
+| `vittil` | 0.1.5 | Apache-2.0 | <https://github.com/vittil-io/vittil> |
 
 `esp_hosted` also carries `protobuf-c` (BSD-2-Clause, `components/esp_hosted/common/protobuf-c/LICENSE`),
 and `esp_codec_dev` carries a Microsemi ZL38063 driver under its own licence

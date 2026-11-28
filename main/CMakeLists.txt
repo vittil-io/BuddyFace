@@ -36,7 +36,8 @@ else()
 endif()
 set(reqs lvgl esp_lcd driver esp_timer
          esp_wifi esp_netif esp_event nvs_flash mqtt esp-tls json
-         esp_websocket_client esp_audio_codec mbedtls esp-sr buddy_ble esp_app_format)
+         esp_websocket_client esp_audio_codec mbedtls esp-sr buddy_ble esp_app_format
+         vittil)
 # face_catalogue reads the artwork partition (ADR 0009).
 if(CONFIG_BUDDY_SCREEN_FACE)
     list(APPEND reqs spi_flash esp_partition)

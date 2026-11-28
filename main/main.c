@@ -52,6 +52,7 @@
 #include "net.h"
 #include "sleep.h"
 #include "audio.h"
+#include "vittil.h"
 
 static const char *TAG = "buddy-display";
 
@@ -243,6 +244,9 @@ static void face_timer(lv_timer_t *t)
 
 void app_main(void)
 {
+    /* Crash reports: a panic's coredump is kept in flash and uploaded on the next boot,
+     * once the network is up. First, so its log ring holds the whole boot. */
+    vittil_start();
     ESP_LOGI(TAG, "BuddyOS STEM display — " PANEL_NAME " %dx%d", LCD_W, LCD_H);
     mem_report("boot");
 
